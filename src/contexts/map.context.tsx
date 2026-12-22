@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useEffect, useMemo, useState } from 'react'
-import { LayerProps, MapRef, VectorTileSource } from 'react-map-gl/maplibre'
+import { LayerProps, MapRef } from 'react-map-gl/maplibre'
+import type { VectorTileSource } from 'maplibre-gl'
 import { APISignalementTiles } from '../config/map/layers'
 
 interface MapContextValue {

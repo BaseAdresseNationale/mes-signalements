@@ -12,7 +12,7 @@ export class MapboxStyleSwitcherControl implements IControl {
     this.currentStyleIndex = 0
   }
 
-  public getDefaultPosition(): string {
+  public getDefaultPosition(): ControlPosition {
     const defaultPosition = 'top-right'
     return defaultPosition
   }

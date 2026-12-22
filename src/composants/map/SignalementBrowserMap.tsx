@@ -1,8 +1,8 @@
 import React, { useEffect } from 'react'
 import { Signalement } from '../../api/signalement'
 import { FeatureCollection, Geometry } from 'geojson'
+import type { GeoJSONSource } from 'maplibre-gl'
 import {
-  GeoJSONSource,
   Layer,
   MapLayerMouseEvent,
   Popup,

@@ -15,7 +15,7 @@ export class MaplibreLayerVisibilityControl implements IControl {
 
   constructor(private props: CadastreToggleProps) {}
 
-  public getDefaultPosition(): string {
+  public getDefaultPosition(): ControlPosition {
     const defaultPosition = 'top-right'
     return defaultPosition
   }

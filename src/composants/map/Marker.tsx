@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { MarkerDragEvent, MarkerEvent } from 'react-map-gl/dist/esm/types'
+import { MarkerDragEvent, MarkerEvent } from 'react-map-gl/maplibre'
 import { Marker as _Marker, Popup } from 'react-map-gl/maplibre'
 import styled from 'styled-components'
 import { DEFAULT_COLOR_DARK } from '../../config/map/layers'
@@ -34,10 +34,10 @@ export interface MarkerProps {
   coordinates: [number, number]
   color?: string
   opacity?: number
-  onDragEnd?: (event: MarkerDragEvent<any>) => void
+  onDragEnd?: (event: MarkerDragEvent) => void
   popupContent?: React.ReactNode
   showPopup?: boolean
-  onClick?: (event: MarkerEvent<any, any>) => void
+  onClick?: (event: MarkerEvent<any>) => void
 }
 
 export function Marker({
