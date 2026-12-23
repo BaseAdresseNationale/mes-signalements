@@ -21,7 +21,7 @@ export class PanoramaxToggleControl implements IControl {
 
   constructor(private props: PanoramaxToggleProps) {}
 
-  public getDefaultPosition(): string {
+  public getDefaultPosition(): ControlPosition {
     return 'top-right'
   }
 

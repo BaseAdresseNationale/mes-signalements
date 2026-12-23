@@ -11,7 +11,7 @@ export class CreateAdresseButtonControl implements IControl {
 
   constructor(private props: CreateAdresseButtonProps) {}
 
-  public getDefaultPosition(): string {
+  public getDefaultPosition(): ControlPosition {
     const defaultPosition = 'top-right'
     return defaultPosition
   }

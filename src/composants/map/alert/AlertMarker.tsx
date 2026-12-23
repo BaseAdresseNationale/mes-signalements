@@ -1,11 +1,11 @@
 import React from 'react'
-import { MarkerDragEvent } from 'react-map-gl/dist/esm/types'
+import { MarkerDragEvent } from 'react-map-gl/maplibre'
 import { Marker as _Marker } from 'react-map-gl/maplibre'
 import styled from 'styled-components'
 
 export interface MarkerProps {
   coordinates: [number, number]
-  onDragEnd: (event: MarkerDragEvent<any>) => void
+  onDragEnd: (event: MarkerDragEvent) => void
 }
 
 const StyledMarker = styled(_Marker)`

@@ -105,7 +105,7 @@ export function AdresseSearchMap({ options }: Readonly<AdresseSearchMapProps>) {
           key={layer.id}
           {...(layer as any)}
           {...options[layer.id]}
-          paint={{ ...layer.paint, ...options[layer.id]?.paint } as any}
+          paint={{ ...layer.paint, ...(options[layer.id] as { paint?: object } | undefined)?.paint } as any}
         />
       ))}
     </Source>

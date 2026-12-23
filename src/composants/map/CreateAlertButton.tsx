@@ -77,7 +77,7 @@ export class CreateAlertButtonControl implements IControl {
 
   constructor(private props: CreateAlertButtonProps) {}
 
-  public getDefaultPosition(): string {
+  public getDefaultPosition(): ControlPosition {
     return 'top-right'
   }
 
